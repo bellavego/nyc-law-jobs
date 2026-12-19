@@ -33,7 +33,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | *Members only* | General Liability Attorney | New York | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | Legal Assistant | New York | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | Paralegal | New York | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Vice President, Private Funds Legal Counsel - | New York | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| *Members only* | Vice President, Private Funds Legal Counsel | New York | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | Markets Product Compliance Officer, Vice President | New York | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | Leveraged Finance/Capital Solutions Of Counsel (New York) | New York | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | Vice President or Senior Vice President, Attorney, Global Private Debt | New York | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
