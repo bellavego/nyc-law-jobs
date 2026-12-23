@@ -1,6 +1,6 @@
 # New York Law Jobs
 
-**360 open roles at 136 employers** · updated December 22, 2026
+**360 open roles at 136 employers** · updated December 23, 2026
 
 Every open legal role in New York City: associate, paralegal, legal assistant, law clerk, compliance and in-house roles at law firms and companies.
 
