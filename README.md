@@ -1,6 +1,6 @@
 # New York Law Jobs
 
-**362 open roles at 143 employers** · updated December 23, 2026
+**362 open roles at 143 employers** · updated December 24, 2026
 
 Every open legal role in New York City: associate, paralegal, legal assistant, law clerk, compliance and in-house roles at law firms and companies.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** DLA Piper (30), Sullivan and Cromwell (13), EY (8), Hogan Lovells (8), Lewis Brisbois (8), Goldman Sachs (8), Beacon Hill Staffing Group (via Beacon Hill Staffing) (7), Greenberg Traurig (7)
 
-**26 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs).
+**16 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -45,16 +45,16 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Bankruptcy & Corporate Restructuring Associate Attorney | New York | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | Personal Injury Defense Litigation Attorney | New York | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=commercial-litigation&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | *Members only* | VP - Financial Crime Advisory | New York | 5+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Employment Law Counsel | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=labor-employment&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Litigation Docket Specialist | New York City | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Civil Defense Attorney - Casualty - New York Offices | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=commercial-litigation&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Professional Liability Attorney - 3-7 Yrs Experience - New York, NY | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Corporate Compliance Officer | New York City +more | 7+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Sanctions Operations Analyst | New York City +more | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=compliance-privacy&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Paralegal | New York | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Restructuring Associate | New York | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=restructuring-bankruptcy&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Assistant District Attorney- Financial Frauds Bureau | New York | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=criminal-public-defense&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
-| *Members only* | Legal Counsel | New York | 1+ yr | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=general-counsel-in-house&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| Guardian Life | Employment Law Counsel | New York | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/guardian-life-employment-law-counsel-598f688?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [Gibson Dunn](https://www.bellavego.com/firms/gibson-dunn?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Litigation Docket Specialist | New York City | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/gibson-dunn-litigation-docket-specialist-c6beee0?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Civil Defense Attorney - Casualty - New York Offices | New York | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/marshall-dennehey-civil-defense-attorney-casualty-new-york-offices-41401f8?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [Marshall Dennehey](https://www.bellavego.com/firms/marshall-dennehey?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Professional Liability Attorney - 3-7 Yrs Experience - New York, NY | New York | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/marshall-dennehey-professional-liability-attorney-3-7-yrs-experience-new-york-ny-2b8c5ca?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [Anthropic](https://www.bellavego.com/firms/anthropic?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Corporate Compliance Officer | New York City +more | 7+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/anthropic-corporate-compliance-officer-ad9ee46?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [Anthropic](https://www.bellavego.com/firms/anthropic?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Sanctions Operations Analyst | New York City +more | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/anthropic-sanctions-operations-analyst-c917279?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| Lincoln Avenue Communities | Paralegal | New York | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/lincoln-avenue-communities-paralegal-aa7c836?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [O'Melveny and Myers](https://www.bellavego.com/firms/o-melveny-and-myers?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Restructuring Associate | New York | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/o-melveny-and-myers-restructuring-associate-74bf608?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| [NYC Bronx District Attorney](https://www.bellavego.com/firms/nyc-bronx-district-attorney?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Assistant District Attorney- Financial Frauds Bureau | New York | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/nyc-bronx-district-attorney-assistant-district-attorney-financial-frauds-bureau-48cf149?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
+| NYC Admin For Children'S Svcs | Legal Counsel | New York | 1+ yr | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/nyc-admin-for-children-s-svcs-legal-counsel-7d6314b?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Financial Services Risk Management, Structured Finance - Transactions, Senior | New York | 1+ yr | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ey-financial-services-risk-management-structured-finance-transactions-sen-d8d627b?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | [EY](https://www.bellavego.com/firms/ey?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Risk Consulting - Enterprise Risk - Sr Manager - Life Sciences - Regulatory Affairs | New York | 8+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ey-risk-consulting-enterprise-risk-sr-manager-life-sciences-regulatory-af-ff6b084?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) | Associate, Legal Operations | New York +more | 3+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/ares-management-associate-legal-operations-caafad7?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs) |
@@ -394,7 +394,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
