@@ -2,28 +2,26 @@
 
 Legal roles in New York City: associate, paralegal, legal assistant, law clerk, compliance and in-house roles at law firms and companies.
 
-**448 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-search).
+**448 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (5)](#new-in-the-last-3-days-5)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 5 newest roles here now ([titles](#new-in-the-last-3-days-5)).
 
 **Closing in the next 7 days (5 jobs)**
 
 - **Jan 4** · [Summer 2027 Democracy Legal Internship - NYC and DC](https://www.bellavego.com/jobs/brennan-center-for-justice-summer-2027-democracy-legal-internship-nyc-and-dc-6e37def?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-closing) · Brennan Center for Justice · New York, NY +1 · [2 more at Brennan Center for Justice](https://www.bellavego.com/firms/brennan-center-for-justice/2027-summer?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.closing-more)
-- **Jan 5** · [Pre-Law Paralegal (June 2027 Start Date)](https://www.bellavego.com/jobs/kostelanetz-pre-law-paralegal-june-2027-start-date-884b5b3?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-closing) · Kostelanetz · New York, NY +1
+- **Jan 5** · [Pre-Law Paralegal (June 2027 Start Date)](https://www.bellavego.com/jobs/kostelanetz-pre-law-paralegal-june-2027-start-date-884b5b3?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-closing) · Kostelanetz · New York, NY +1 · $70K-$77K a year
 - **Jan 5** · [Summer 2027 Law Student Summer Internship](https://www.bellavego.com/jobs/new-york-civil-liberties-union-summer-2027-law-student-summer-internship-98d16af?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-closing) · New York Civil Liberties Union · New York, NY
 - [More closing dates](#more-closing-dates)
 
+Jump to: [New in the last 3 days (5)](#new-in-the-last-3-days-5)
+
 **Newest free jobs**
 
-- [Associate; Global Financial Crimes Specialist](https://www.bellavego.com/jobs/bank-of-america-associate-global-financial-crimes-specialist-1b06165?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · Bank of America · New York, NY · posted Dec 28
-- [Specialist, Client Development - Private Equity](https://www.bellavego.com/jobs/simpson-thacher-specialist-client-development-private-equity-a344419?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · Simpson Thacher · New York, NY · posted Dec 28
-- [Director, Case Manager - Technology Consulting](https://www.bellavego.com/jobs/fti-consulting-director-case-manager-technology-consulting-27ef2e1?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · FTI Consulting · New York, NY +7 · posted Dec 28
-- [Derivatives Lawyer](https://www.bellavego.com/jobs/macquarie-derivatives-lawyer-52c3e36?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · Macquarie · New York, NY · posted Dec 28
+- [Associate; Global Financial Crimes Specialist](https://www.bellavego.com/jobs/bank-of-america-associate-global-financial-crimes-specialist-1b06165?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · Bank of America · New York, NY · $175K-$180K a year · posted Dec 28
+- [Specialist, Client Development - Private Equity](https://www.bellavego.com/jobs/simpson-thacher-specialist-client-development-private-equity-a344419?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · Simpson Thacher · New York, NY · $95K-$120K a year · posted Dec 28
+- [Director, Case Manager - Technology Consulting](https://www.bellavego.com/jobs/fti-consulting-director-case-manager-technology-consulting-27ef2e1?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · FTI Consulting · New York, NY +7 · $180K a year · posted Dec 28
+- [Derivatives Lawyer](https://www.bellavego.com/jobs/macquarie-derivatives-lawyer-52c3e36?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · Macquarie · New York, NY · $130K-$260K a year · posted Dec 28
 - [2027 Summer Public Service Fellowship](https://www.bellavego.com/jobs/new-york-state-attorney-general-2027-summer-public-service-fellowship-e5e2c0c?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-free) · New York State Attorney General · New York, NY +1 · posted Dec 26
-
-**A free account opens 5 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/new-york?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.top-new) or [the titles below](#new-in-the-last-3-days-5). Sign in with Google, no card.
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -31,7 +29,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (5
 
 **Employers with the most open roles:** DLA Piper (29), NYLAG (16), Sullivan and Cromwell (13), Hogan Lovells (9), Davis Polk (8), EY (8). 329 postings state pay and 23 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -498,4 +496,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/nyc-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/nyc-law-jobs/issues/new).
