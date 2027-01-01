@@ -25,12 +25,6 @@ Jump to: [New in the last 3 days (4)](#new-in-the-last-3-days-4)
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
-**462 open postings from 193 employers on our board** (452 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** DLA Piper (29), NYLAG (16), Sullivan and Cromwell (13), Hogan Lovells (9), Davis Polk (8), EY (8). 329 postings state pay and 23 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -463,6 +457,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Legal Support Specialist | New York, NY | 4+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=dfd4a13&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.locked-trial) |
 | Director, Attorney Talent Acquisition | New York, NY | 10+ yrs | [Opens Jan 2](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=2f0d445&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.locked-trial) |
 | Vice President, Decentralized Finance OnChain Counsel - Corporate | New York, NY | 3+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=3105dca&utm_source=github&utm_medium=list&utm_campaign=nyc-law-jobs&utm_content=nyc-law-jobs.locked-trial) |
+
+## This list in numbers
+
+**462 open postings from 193 employers on our board** (452 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** DLA Piper (29), NYLAG (16), Sullivan and Cromwell (13), Hogan Lovells (9), Davis Polk (8), EY (8). 329 postings state pay and 23 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/nyc-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
